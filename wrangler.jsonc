@@ -1,0 +1,9 @@
+{
+  "name": "cloudflare-lesson05-demo",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}
